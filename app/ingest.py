@@ -1,4 +1,10 @@
 import requests
+from datetime import date
+
+from app.core.db import SessionLocal
+from app.models.products import Set, Category
+
+BASE_URL = "https://tcgcsv.com/tcgplayer"
 
 # TCG CSV copy pasted example
 
